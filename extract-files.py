@@ -56,8 +56,6 @@ blob_fixups: blob_fixups_user_type = {
         'vendor/lib64/libets_teeclient_v2.so',
     ): blob_fixup()
         .replace_needed('libion.so', 'libion_qsecom_shim.so'),
-    'vendor/lib64/libmot_chi_desktop_helper.so': blob_fixup()
-        .add_needed('libgui_shim_vendor.so'),
     # thermal-engine-v2 names its CPU frequency devices cpu-cluster%d, so the
     # v1-era cpu0 and cpu6 actions match nothing and both CPU rules get
     # rejected, leaving the CPU without thermal-engine mitigation. The kernel
