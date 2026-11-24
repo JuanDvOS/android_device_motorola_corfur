@@ -19,3 +19,6 @@ ro.vendor.radio.imei.sv=26
 
 # Sensors
 ro.vendor.sensors.mot_ltv=true
+
+# NFC
+persist.vendor.nfc.st.multisim_fw_config=true
