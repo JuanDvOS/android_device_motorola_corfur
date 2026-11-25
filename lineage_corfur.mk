@@ -22,6 +22,6 @@ PRODUCT_MODEL := moto g71 5G
 PRODUCT_GMS_CLIENTID_BASE := android-motorola
 
 PRODUCT_BUILD_PROP_OVERRIDES += \
-    BuildDesc="corfur_g-user 12 S2RUBS32.51-15-9-17 5404f0-d7d7e9 release-keys" \
-    BuildFingerprint=motorola/corfur_g/corfur:12/S2RUBS32.51-15-9-17/5404f0-d7d7e9:user/release-keys \
+    BuildDesc="corfur_g-user 12 S2RUBS32.51-15-3-20 202c1e-4bdb2 release-keys" \
+    BuildFingerprint=motorola/corfur_g/corfur:12/S2RUBS32.51-15-3-20/202c1e-4bdb2:user/release-keys \
     DeviceProduct=corfur_g

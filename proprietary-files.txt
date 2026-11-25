@@ -1,3 +1,5 @@
+# All unpinned blobs are extracted from corfur_g S2RUBS32.51-15-3-20
+
 # ACDB Data
 vendor/etc/acdbdata/nn_ns_models/candidate__2.7.20__3.0.0_0.0__eai_v1.00.pmd
 vendor/etc/acdbdata/nn_ns_models/fai__2.0.0_0.1__3.0.0_0.0__eai_1.00.pmd
