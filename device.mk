@@ -81,11 +81,10 @@ PRODUCT_COPY_FILES += \
     frameworks/native/data/etc/android.hardware.nfc.hcef.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.nfc.hcef.xml \
     frameworks/native/data/etc/android.hardware.nfc.uicc.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.nfc.uicc.xml
 
-# Touch firmware for recovery, which loads the touch drivers before /vendor
+# Touch firmware for recovery
 PRODUCT_COPY_FILES += \
-    $(foreach f,csot_goodix_cfg_group.bin goodix-csot-gt9916S-2201040d-61EA60E3-rhodep.bin \
-        goodix-tianma-gt9916S-2201040d-61EA66BC-rhodep.bin tianma_goodix_cfg_group.bin, \
-        vendor/motorola/rhodep/proprietary/vendor/firmware/$(f):$(TARGET_COPY_OUT_VENDOR_RAMDISK)/lib/firmware/$(f))
+    $(foreach f,goodix_cfg_group.bin goodix_firmware.bin, \
+        vendor/motorola/corfur/proprietary/vendor/firmware/$(f):$(TARGET_COPY_OUT_VENDOR_RAMDISK)/lib/firmware/$(f))
 
 # Sensors
 PRODUCT_PACKAGES += \
